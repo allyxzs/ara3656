@@ -1,0 +1,33 @@
+{
+ "n": 3656,
+ "name": "Neighborhoods & Districts Scale & Distance Calculator",
+ "function": "converts map measurements for district walks: real distance and area from the scale you type in",
+ "palette": "#fb7185",
+ "layout": "rail",
+ "port": 36560,
+ "defaults": [
+  8.0,
+  10000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  0.8,
+  100.0,
+  0.4,
+  0.4
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\"/><rect x=\"64\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".6\"/><rect x=\"16\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".45\"/><rect x=\"64\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".8\"/></svg>"
+}
